@@ -9,7 +9,7 @@ Aimibot教育机器人是本公司自主研发生产的一款教学机器人底�
 所有产品都经过生产人员的系统测试，质量保证，安全可靠，我们尽最大的努力使您在体验Aimibot教育机器人时感到舒适，同时在拆包时请您仔细检查组件完整。
 
 ## 1.2发货清单
-![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img1.png)
+![](https://raw.githubusercontent.com/Matterwiki/matterwiki.github.io/master/assets/technologies.png)
 
 |基础部件（全部发货）                        |可选配件         | 
 |-----------------------------------------|---------------|
