@@ -12,6 +12,7 @@ Aimibot教育机器人是本公司自主研发生产的一款教学机器人底�
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img1.png)
 
 |  学号  |   名字  | 
+|-------|---------|
 |   01   |   牛牛 | 
 
 |                   |	移动Aimibot教育机器人平台、教育机器人充电器      |
