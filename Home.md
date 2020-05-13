@@ -1,5 +1,5 @@
 # 第1章 产品简介
-
+![](https://github.com/AimiplusTech/aimibotV2/blob/fe1b318fe065d3ccd2eb8d4da159617628716db9/images/img1.png)
 ## 1.1 产品介绍
 
 ### 1.1.1 简介
@@ -9,7 +9,9 @@ Aimibot教育机器人是本公司自主研发生产的一款教学机器人底�
 所有产品都经过生产人员的系统测试，质量保证，安全可靠，我们尽最大的努力使您在体验Aimibot教育机器人时感到舒适，同时在拆包时请您仔细检查组件完整。
 
 ## 1.2发货清单
-![](https://github.com/AimiplusTech/aimibotV2/blob/fe1b318fe065d3ccd2eb8d4da159617628716db9/images/img7.png)
+
+![产品主体](https://github.com/AimiplusTech/aimibotV2/blob/fe1b318fe065d3ccd2eb8d4da159617628716db9/images/img1.png)![Aimibot教育机器人充电器](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img2.png)
+
 |基础部件（全部发货）                        |可选配件         | 
 |-----------------------------------------|---------------|
 |移动Aimibot教育机器人平台、教育机器人充电器    |7自由度机械手臂   | 
@@ -78,50 +80,29 @@ Aimibot教育机器人平台还附带了许多先进的机器人控制客户端�
 
 ## 2.1 符号及意义
 
-危险      该标记表示[极有可能导致死亡或者重伤]的相关内容。
-警告      该标记表示[极有可能导致伤害或财产损害] 的相关内容。
-警惕      忽视此符号指令可能会有人身伤害的风险。
-严令禁止  该图形标记表示不可实施的内容。
-强制要求  该图形标记表示必须实施的内容。
+![符号及意义](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img3.png)
 
 ## 2.2 操作防范
 
-机器人表面为金属材质，请勿与电路板直接接触；
-机器人边缘锋利，小心接触，防止划伤；
-操作机器人时避免速度过快，引起碰撞；（此机器人已经限制最大速度为1m/s）
-搬运时以及设置作业时，请勿落下或倒置；
-非专业人士不要私自对Aimibot教育机器人进行拆卸；
-不使用非原厂标配的电池、电源、充电座；
-运行请勿用手触碰Aimibot教育机器人；
-不要在有水、腐蚀性、易燃性气体等环境内使用机器人；
-不要放置在加热器或者大型电阻器等发热体周围；
+![操作防范](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img4.png)
 
 ## 2.3 电池安全
 
-充电器与产品应一起放在通风干燥的环境中使用；
-正常充电时，充电器指示灯为红色，当指示灯转变成绿色时表示已经充满；
-停止充电时，应该先拔下220v插头，然后取下电池插头；
-产品长期不使用，需要每3到6个月充一次电；
-禁止长时间无人看护的情况下充电，禁止长时间挂充；（本机器人一般充满电时间为5—6个小时）
+![电池安全](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img5.png)
 
 ## 2.4 储存安全
 
-避免处于低于20℃或高于40℃温度地方储存；
-避免长期放置在阳光直射位置；
-避免在泥土和多灰尘环境下储存；
-远离较强的振动环境；
-远离高湿度环境；
-远离静电环境。
+![存储安全](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img6.png)
 
 有任何产品手册上未提到的问题可联系我们；
 
-邮箱：aimiplus@163.com 
+**邮箱：**aimiplus@163.com 
 
-公众号：爱米家智能公众号
+**公众号：**爱米家智能公众号
 
-联系电话：0731-85218071 
+**联系电话：**0731-85218071 
 
-联系人：谭晓珊
+**联系人：**谭晓珊
 
 # 第3章 硬件手册
 
@@ -134,7 +115,10 @@ Aimibot教育机器人拥有一系列令人印象深刻的智能移动机器人�
 ### 3.2.1 规格
 
 基础的Aimibot教育机器人体重为20kg，其坚固的铁机身和坚固的结构使它们几乎坚不可摧这些特性也使得它们能够承载非常大的载荷，Aimibot教育机器人可以承载50kg的额外重量，可轻松完成各种室内搬运任务。其三维尺寸如下图所示:
+
 ![Aimibot教育机器人尺寸图](https://github.com/AimiplusTech/aimibotV2/blob/ab906bd39bfd5f7bffd1179b3fdff5b6fe51c76d/img7.png)
+
+![Aimibot教育机器人爆炸图](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img8.png)
 
 ### 3.2.2 机器人参数
 
@@ -167,6 +151,8 @@ Aimibot教育机器人车体主要由铝制顶板以及碳钢组成，机身容�
 ## 3.5 Aimibot教育机器人拓展接口面板
 
 Aimibot教育机器人顶部面板安装有一个拓展接口面板，上面集成了两个USB口、一个网口、一个HDMI接口，以及电脑天线。下部面板包含机器人充电接口，信号指示灯，急停按钮。
+
+![Aimibot教育机器人扩展接口面板](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img10.png)
 
 ### 3.5.1 外部接口
 
@@ -206,9 +192,13 @@ Aimibot教育机器人电池电压小于20V时，内置蜂鸣器将间断持续�
 
 本Aimibot教育机器人前端安装有五个超声波传感器 ，每个超声波的有效监测范围为3m，检测幅度为15°，为避免碰撞、特征识别、定位和导航提供目标检测和距离信息。
 
+![机器人轮子及放跌落传感器装配图](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img12.png)
+
 ## 3.9 防跌落传感器
 
 Aimibot教育机器人底盘前后端安装有两个防跌落传感器，其检测范围为15cm，为机器人避免在凹凸不平地面运行时，跌落到无法运行的凹槽处，提供前后落差距离。
+
+![Aimibot教育机器人扩展接口面板](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img10.png)
 
 ## 3.10 数字姿态传感器
 
@@ -230,19 +220,27 @@ Aimibot教育机器人可选配7自由度机器人手臂，与机器人内部可
 
 1. 将Aimibot教育机器人拆封后， 将铝柱支撑杆旋钮至底盘。
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img13.png)
+
 2. 将显示屏支架用螺丝固定在底盘上面。
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img14.png)
 
 3. 将二层板安装孔对准铝柱螺纹孔，用螺丝固定。
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img15.png)
+
 4. 将电脑显示器安装到显示器上面，可自由调节角度和高度。
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img16.png)
 
 5. 将配套的显示器电源线，和HDMI线连接显示器，特别注意：显示器电源线正负反接
 
-7. 旋钮电源开关，打开显示器电源开关，等待一段时间件待机器人正常开机。
+6. 旋钮电源开关，打开显示器电源开关，等待一段时间件待机器人正常开机。
 
-8. 进入linux系统界面，用户可根据基本例程学习机器人使用或者进行二次开发，验证试验。
+7. 进入linux系统界面，用户可根据基本例程学习机器人使用或者进行二次开发，验证试验。
 
-9. 实验完成后，用户先关闭机载电脑电源，后关闭机器人电源
+8. 实验完成后，用户先关闭机载电脑电源，后关闭机器人电源
 
 # 第4章 ROS开发
 
@@ -252,7 +250,11 @@ Aimibot教育机器人可选配7自由度机器人手臂，与机器人内部可
 
 1. 在Home目录下空白处右击，点击New Folder建立一个文件夹，命名为Amos_WS
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img17.png)
+
 2. 在Amos_WS文件夹内建立src文件夹
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img18.png)
 
 注：以上两步也可通过执行命令完成： 
 
@@ -260,11 +262,15 @@ Aimibot教育机器人可选配7自由度机器人手臂，与机器人内部可
 
 3. 编译工作空间，在Amos_WS目录下打开终端，执行catkin_make，可以看到Amos_WS里生成build和devel两个文件夹
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img19.png)
+
 4. 设置环境变量，设置环境变量是为了让系统知道功能包的位置在哪，以便能找到。每次打开终端，系统都会先执行home目录下的.bashrc文件（默认隐藏， crtl+h查看）。所以我们将加载此工作空间的环境变量的命令添加到脚本文件，执行：
 
 `echo "source ~/aimibot_ws/devel/setup.bash" >> ~/.bashrc`
 
 5. 建立工作空间完成，可关闭终端
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img20.png)
 
 ### 4.1.2 获取aimibot源代码并编译
 
@@ -283,6 +289,8 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 获取激光雷达驱动：
 
 `git clone https://github.com/AimijiaTech/ls01B_ros.git `
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img21.png)
 
 2. 编译工作空间
 
@@ -306,6 +314,8 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 编译：在工程目录Amos_WS下使用catkin_make :
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img22.png)
+
 3. 加载工程环境变量：
 
 `source devel/setup.bash`
@@ -317,6 +327,8 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 通过在终端中执行ls /dev/ttyUSB*查看数据传输接口是否正常，如果正常会有两个串口显示，名称为/dev/ttyUSB0和/dev/ttyUSB1，其中一个与底层嵌入式通信，一个为激光雷达的数据传输口，因电脑差异序号可能存在差别。
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img23.png)
+
 5. 测试底盘通信与激光雷达：
 
 在终端中运行sudo chmod 777 /dev/ttyUSB* 获得串口操作权限。
@@ -325,11 +337,16 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 `roslaunch aimibot test.launch`
 
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改test.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/>中的value值即可），与底层通信正常如图所示。
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img24.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img25.png)
+
 执行:
 
 `roslaunch aimijia ls01B_laser.launch serial_port:=”/dev/ttyUSB0”`
 
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改ls01B_laser.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可） ，与激光雷达正常如图所示。
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img26.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img27.png)
 
 ### 4.1.3 查看数据结构
 
@@ -361,15 +378,23 @@ Aimibot通过自定义的ROS的消息存放底层驱动板通过串口上传的�
 * /joint_states：发布机器人的驱动电机状态
 * /odom：发布里程计信息
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img28.png)
+
 可通过ROS中的rostopic type（打印话题类型） + rostopic echo（打印话题数据->消息） 具体查看某项数据格式及具体数值，例如查看Imu数据执行如下命令：
 
 `rostopic type /aimijia/sensors/imu_data`
 
 `rostopic echo /aimijia/sensors/imu_data`
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img29.png)
+
 通过rqt_plot可视化数据,在“Topic”栏中输入 要查看的消息，点击添加到绘图界面，使用调整绘图界面的数据波形位置
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img30.png)
+
 如图所示，我们在显示界面中看到机器人的偏转角度和角速度波形，此时可适当碰触机器人，正常情况下可看到角速度数据产生波动。
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img31.png)
 
 # 第5章 控制Aimibot运动
 
@@ -386,6 +411,8 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改keyboard_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
 
 如下图所示，在终端中出现提示：
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img32.png)
 
 依照终端出现提示信息，其中u、i、o、j、k、l、m控制机器人的方向与速度，q/z、w/x、e/c.实现提速。
 
@@ -423,13 +450,21 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 `sudo jstest /dev/input/js0`
 
 推动摇杆或按下按键，观察数据变化情况，随着摇杆或者按键的调整，数值也跟着发生变化，如图所示，则驱动安装成功。
+
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img33.png)
+
 在终端中执行：
 
 `roslaunch aimibot logitech_teleop.launch`
 
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改logitech_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img34.png)
+
 摇杆控制机器人移动操作如图所示：
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img35.png)
 
 按住左手边顶部按键，相当于打开机器人的接收使能，左手边上、下键对应机器人的前后移动，左、右键对应机器人头部的左旋、右旋。
 
@@ -441,7 +476,11 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改logitech_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img36.png)
+
 正常执行后，可观察到机器人开始在地面上移动，在终端中可实时查看当前机器人输出的位置信息
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img37.png)
 
 # 第6章 超声波避障
 
@@ -481,6 +520,8 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 
 此命令将打开rviz显示环境，我们将观察到实时建图信息，如图所示：
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img38.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img39.png)
+
 3. Aimibot移动控制
 
 新开终端启动罗技手柄操作Aimibot:
@@ -488,6 +529,8 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 `roslaunch aimibot logitech_teleop.launch`
 
 通过无线摇杆控制底盘开始建图，控制机器人在区域中运行，并在rviz的界面中实时显示，获得该区域的完整地图后如图所示：
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img40.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img41.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img42.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img43.png)
 
 4. 保存地图
 
@@ -500,6 +543,8 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 `rosrun map_server map_saver -f ~/map/aimijia_demo`
 
 在文件夹中可看到，地图文件
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img44.png)
 
 关闭所有终端。
 
@@ -529,6 +574,8 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 
 `roslaunch aimibot ls01B_laser.launch`
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img46.png)
+
 3. 加载地图文件：
 
 另开一终端，执行：
@@ -547,9 +594,13 @@ Waiting on transform...，先重启minimal.launch，重新启动amcl_demo.lauch�
 
 在rviz中，点击顶部工具栏中的“2D Pose Estimate”，将鼠标放置在地图中并长按调整头部指向，当激光雷达的障碍物指示线与地图中的物体重合时，校准完成。
 
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img47.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img48.png)
+
 2. 发送导航目标
 
 校准完成后，点击顶部工具栏中的“2D Nav Goal”，再将鼠标点击地图中任意位置，即可使用导航演示功能，机器人生成轨迹并自动运行，如图所示，机器人周围路径越可靠，显示的颜色越趋近于红色：
+
+![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img49.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img50.png)
 
 # 第9章 机械臂控制
 
