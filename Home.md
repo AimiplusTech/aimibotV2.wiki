@@ -11,8 +11,8 @@ Aimibot教育机器人是本公司自主研发生产的一款教学机器人底�
 ## 1.2发货清单
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img1.png)
 
-|                   |	移动Aimibot教育机器人平台、教育机器人充电器      |\t
-|	            |   NUC机载电脑、高清显示屏                       |\t
+|                   |	移动Aimibot教育机器人平台、教育机器人充电器      |
+|	            |   NUC机载电脑、高清显示屏                       |
 |  基础部件（全部发货）|   激光雷达                                    |
 |	            |   windows下Aimibot教育机器人软件、机器人使用文档  |
 |	            |   配套示例源代码                               |
