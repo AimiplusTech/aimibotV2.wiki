@@ -143,7 +143,7 @@ Aimibot教育机器人的组件主要包括：车体、拓展接口面板、用�
 ## 3.3 Aimibot教育机器人顶部面板
 
 Aimibot教育机器人顶部装有铝制顶板，主要为高清显示屏，可承载不大于50kg的重物，主要用加装深度相机、机械手臂、等附加装置或传感器。
-
+安装驱动与依赖
 ## 3.4 机器人本体
 
 Aimibot教育机器人车体主要由铝制顶板以及碳钢组成，机身容纳电池，驱动电机，电子产品和其他常见部件，包括超声波、防跌落传感器、数字姿态传感器,内部直接搭载NUC机载电脑。机身可附加装两块顶部面板（详情见1.4产品安装说明）有足够的空间以支持各种机器人配件，包括无线电以太网，激光测距仪和机械手臂等或更多。
@@ -197,7 +197,7 @@ Aimibot教育机器人电池电压小于20V时，内置蜂鸣器将间断持续�
 ## 3.9 防跌落传感器
 
 Aimibot教育机器人底盘前后端安装有两个防跌落传感器，其检测范围为15cm，为机器人避免在凹凸不平地面运行时，跌落到无法运行的凹槽处，提供前后落差距离。
-
+安装驱动与依赖
 ![Aimibot教育机器人扩展接口面板](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img10.png)
 
 ## 3.10 数字姿态传感器
@@ -257,7 +257,7 @@ Aimibot教育机器人可选配7自由度机器人手臂，与机器人内部可
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img18.png)
 
 注：以上两步也可通过执行命令完成： 
-
+安装驱动与依赖
 `mkdir -p Amos_WS/src`
 
 3. 编译工作空间，在Amos_WS目录下打开终端，执行catkin_make，可以看到Amos_WS里生成build和devel两个文件夹
@@ -306,7 +306,7 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 `sudo apt-get install ros-kinetic-ecl-streams`
 
-`sudo apt-get install ros-kinetic-ecl-mobile-robot `
+`sudo apt-get安装驱动与依赖 install ros-kinetic-ecl-mobile-robot `
 
 `sudo apt-get install ros-kinetic-ecl-command-line `
 
