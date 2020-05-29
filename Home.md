@@ -636,21 +636,19 @@ sudo add-apt-repository "deb http://realsense-hw-public.s3.amazonaws.com/Debian/
 
 相机坐标系 x 轴与相机方向一致。若需要人为更改相机姿态,则需要自己设置aimibotV2_description 的 urdf 描述文件。在 aimibotV2_description/urdf/aimibot.urdf 文件中找到如下设置:
 
-`<joint
-name="realsense_joint"
-type="fixed">
-<origin
-xyz="0.22476 4.8928E-05 0.5145 "
-rpy="0 0 0" />
-<!--这里设置相机姿态
--->
-<parent
-link="base_footprint" />
-<child
-link="realsense_link" />
-<axis
-xyz="0 0 0" />
-</joint>`
+`<joint`
+`name="realsense_joint"`
+`type="fixed">`
+`<origin`
+`xyz="0.22476 4.8928E-05 0.5145 "`
+`rpy="0 0 0" /> <!--这里设置相机姿态-->`
+`<parent`
+`link="base_footprint" />`
+`<child`
+`link="realsense_link" />`
+`<axis`
+`xyz="0 0 0" />`
+`</joint>`
 
 rpy="0 0 0"处可以设置姿态,如果位置有变动,则需要以 base_footprint 底盘坐标系作为参考,来变化
 
