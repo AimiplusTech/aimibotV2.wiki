@@ -276,19 +276,21 @@ Aimibot教育机器人可选配7自由度机器人手臂，与机器人内部可
 
 Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命令下载，在ros中的使用方法如下：
 
+`cd src`
+
 1. 将ros功能包克隆到工作空间的src文件夹下(需安装git工具：sudo apt install git)
 
 获取底层驱动：
 
-`git clone https://github.com/AimijiaTech/aimijia.git`
+`git clone https://github.com/AimiplusTech/aimibotV2.git`
 
 获取仿真模型驱动：
 
-`git clone https://github.com/AimijiaTech/aimibot_description.git`
+`git clone https://github.com/AimiplusTech/aimibotV2_description.git`
 
 获取激光雷达驱动：
 
-`git clone https://github.com/AimijiaTech/ls01B_ros.git `
+`git clone https://github.com/AimiplusTech/ls01b_v2.git`
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img21.png)
 
@@ -321,6 +323,7 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 `source devel/setup.bash`
 
 或者由于之前已经将工程的环境变量加到启动脚本中，也可执行：
+
 `source ~/.bashrc`
 
 4. 查看设备硬件串口号：
@@ -331,8 +334,7 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 5. 测试底盘通信与激光雷达：
 
-在终端中运行sudo chmod 777 /dev/ttyUSB* 获得串口操作权限。
-执行：
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimibot test.launch`
 
@@ -342,7 +344,7 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 执行:
 
-`roslaunch aimijia ls01B_laser.launch serial_port:=”/dev/ttyUSB0”`
+`roslaunch aimibot ls01B_laser.launch serial_port:=”/dev/ttyUSB1”`
 
 （由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改ls01B_laser.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可） ，与激光雷达正常如图所示。
 
