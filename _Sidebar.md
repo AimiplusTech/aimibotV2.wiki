@@ -49,6 +49,9 @@
 * [7.1 Slam原理简介](https://github.com/AimiplusTech/aimibotV2/wiki#71-Slam原理简介)
 * [7.2 激光建图](https://github.com/AimiplusTech/aimibotV2/wiki#72-激光建图)
 * [7.3 视觉建图](https://github.com/AimiplusTech/aimibotV2/wiki#73-视觉建图)
+  * [7.3.1 安装驱动与依赖](https://github.com/AimiplusTech/aimibotV2/wiki#731-安装驱动与依赖)
+  * [7.3.2 确定 realsensor 的位置](https://github.com/AimiplusTech/aimibotV2/wiki#732-确定-realsensor-的位置)
+  * [7.3.3 建图](https://github.com/AimiplusTech/aimibotV2/wiki#733-建图)
 ## 第8 章导航 （Navigation）
 * [8.1 导航原理简介](https://github.com/AimiplusTech/aimibotV2/wiki#81-导航原理简介)
 * [8.2 导航](https://github.com/AimiplusTech/aimibotV2/wiki#82-导航)
