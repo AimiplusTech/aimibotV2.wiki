@@ -338,7 +338,7 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 `roslaunch aimibot test.launch`
 
-（由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改test.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/>中的value值即可），与底层通信正常如图所示。
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改 test.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" />中的 default 值即可),与底层通信正常如图所示。
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img24.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img25.png)
 
@@ -352,31 +352,31 @@ Aimibot的ros功能包已经同步到代码仓库GitHub，用户可通过git命�
 
 ### 4.1.3 查看数据结构
 
-Aimibot通过自定义的ROS的消息存放底层驱动板通过串口上传的数据，消息文件存于aimijia/msg目录中。通过ROS的可视化查看数据类型与数值操作如下：
+Aimibot通过自定义的ROS的消息存放底层驱动板通过串口上传的数据，消息文件存于aimibotV2/msg目录中。通过ROS的可视化查看数据类型与数值操作如下：
 
-1. 在终端中执行 ：
+1. 打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimibot test.launch`
 
-（由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改aimijia test.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改 test.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" /> 中的 default 值即可)
 
 2. 另开终端执行：
 
 `rosrun rqt_topic rqt_topic`
 
-得到aimijia驱动发布的ROS话题如下图所示，也可通过rostopic list查看发布的话题，其中包括：
+得到aimibotV2驱动发布的ROS话题如下图所示，也可通过rostopic list查看发布的话题，其中包括：
 
-* /aimijia/CoreSensors：发布控制系统核心数据，包括防跌落传感器(cliff)、左/右轮编码器(left_encoder:65364,right_encoder:65234)、左/右轮电机接收的PWM值(left_pwm,right_pwm，暂无数据)、外部按键、电池电压（battery:例如17.64）、输出电流；
-* /aimijia/GpInput：发布检测到的外部接口的输入值（analog_input,digtal_input（模拟信号和数字信号）暂无）
-* /aimijia/Ultrasonic：发布超声波传感器数值(disl1~disl6：数值大概在0-150)
-* /aimijia/cliff：发布防跌落传感器数值: bottom（3，0，3）
-* /aimijia/controller_info：发布机器人的内部信息（d_gain,i_gain,p_gain,type）?
-* /aimijia/current：发布电源输出电流（无）
-* /aimijia/sensors/dock_ir：发布红外传感器数据（docking,暂无）
-* /aimijia/sensors/imu_data：发布陀螺仪数据（三轴加速度与机器人的偏转角度和角速度）
-* /aimijia/sensors/imu_data_raw
-* /aimijia/unique_id：发布机器人特有的ID识别号
-* /aimijia/version_info：发布机器人的版本信息
+* /aimibot/CoreSensors：发布控制系统核心数据，包括防跌落传感器(cliff)、左/右轮编码器(left_encoder:65364,right_encoder:65234)、左/右轮电机接收的PWM值(left_pwm,right_pwm，暂无数据)、外部按键、电池电压（battery:例如17.64）、输出电流；
+* /aimibot/GpInput：发布检测到的外部接口的输入值（analog_input,digtal_input（模拟信号和数字信号）暂无）
+* /aimibot/Ultrasonic：发布超声波传感器数值(disl1~disl6：数值大概在0-150)
+* /aimibot/cliff：发布防跌落传感器数值: bottom（3，0，3）
+* /aimibot/controller_info：发布机器人的内部信息（d_gain,i_gain,p_gain,type）?
+* /aimibot/current：发布电源输出电流（无）
+* /aimibot/sensors/dock_ir：发布红外传感器数据（docking,暂无）
+* /aimibot/sensors/imu_data：发布陀螺仪数据（三轴加速度与机器人的偏转角度和角速度）
+* /aimibot/sensors/imu_data_raw
+* /aimibot/unique_id：发布机器人特有的ID识别号
+* /aimibot/version_info：发布机器人的版本信息
 * /joint_states：发布机器人的驱动电机状态
 * /odom：发布里程计信息
 
@@ -406,13 +406,17 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 
 ## 5.2 keyboard键盘控制
 
-打开一终端执行sudo chmod 777 /dev/ttyUSB*获得串口权限，执行:
+进入 Amos_WS/src/aimibotV2/scripts,给 aimibot_teleop_key 权限,操作如下:
+
+`cd Amos_WS/src/aimibotV2/scripts`
+
+`sudo chmod 777 aimibot_teleop_key`
+
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimijia keyboard_teleop.launch`
 
-（由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改keyboard_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
-
-如下图所示，在终端中出现提示：
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改keyboard_teleop.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" /> 中的default 值即可),如下图所示,在终端中出现提示:
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img32.png)
 
@@ -456,11 +460,11 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img33.png)
 
-在终端中执行：
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimibot logitech_teleop.launch`
 
-（由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改logitech_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改logitech_teleop.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" />中的 default值即可)
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img34.png)
 
@@ -470,19 +474,20 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 
 按住左手边顶部按键，相当于打开机器人的接收使能，左手边上、下键对应机器人的前后移动，左、右键对应机器人头部的左旋、右旋。
 
-## 5.4 ROS节点发布消息控制机器人以三角形轨迹运动
+## 5.4 ROS 节点发布消息控制机器人以圆形轨迹运动
 
-在终端中执行：
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
-`roslaunch aimibot move_demo.launch`
+`roslaunch aimibot movecircular.launch`
 
-（由于串口号为随机分配，所以也可能是”/dev/ttyUSB0”，只需修改logitech_teleop.launch文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value值即可）
+（由于串口号为随机分配，所以也可能是”/dev/ttyUSB1”，只需修改movecircular.launch文件中的<arg name="serialport" default="/dev/ttyUSB0" />中的value值即可）
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img36.png)
 
-正常执行后，可观察到机器人开始在地面上移动，在终端中可实时查看当前机器人输出的位置信息
+正常执行后,可观察到机器人开始在地面上按圆形轨迹移动
 
-![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img37.png)
+
+视频展示链接:(xxx)
 
 # 第6章 超声波避障
 
@@ -494,13 +499,17 @@ Aimibot通过键盘和罗技手柄等外设，进行简单运动，还可以通�
 
 （注：查看串口、获取操作权限、底盘串口与激光雷达串口的串口号的分配与上述步骤一致）
 
-打开终端，启动UltrasnoicObstacle.launch文件，执行：
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimibot UltrasnoicObstacle.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改UltrasnoicObstacle.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" />中的default 值即可)
 
 如图所示：
 
 启动成功后，Aimibot会自动向前运动，经过障碍物时会根据障碍物方位主动停止或者调整方位向前运动。
+
+视频演示链接:(xxx)
 
 # 第7章 建图（SLAM）
 
@@ -512,25 +521,40 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 
 （注：查看串口、获取操作权限、底盘串口与激光雷达串口的串口号的分配与上述步骤一致）
 
-1. 打开终端，启动底盘，执行：
+1. 打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,启动底盘,执行:
 
 `roslaunch aimibot minimal.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改 minimal.launch 文件中的<arg name="serialport"
+default="/dev/ttyUSB0" />中的 default 值即可)
 
 2. 新开终端启动gmapping,用于构建地图，执行：
 
 `roslaunch aimibot ls01B_gmapping_demo.launch`
 
-此命令将打开rviz显示环境，我们将观察到实时建图信息，如图所示：
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB0”,只需修改ls01B_gmapping_demo.launch 文件中的<param name="serial_port" value="/dev/ttyUSB1"/>中的 value 值即可)
+
+此命令将打开 rviz 显示环境,我们将观察到实时建图信息,如图所示:
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img38.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img39.png)
 
 3. Aimibot移动控制
 
-新开终端启动罗技手柄操作Aimibot:
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,通过键盘操作 Aimibot:
+
+`roslaunch aimibot keyboard_teleop.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改 keyboard_teleop.launch文件中的<arg name="serialport" default="/dev/ttyUSB0" /> 中的 default 值即可)
+
+或者打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,启动罗技手柄操作Aimibot:
 
 `roslaunch aimibot logitech_teleop.launch`
 
-通过无线摇杆控制底盘开始建图，控制机器人在区域中运行，并在rviz的界面中实时显示，获得该区域的完整地图后如图所示：
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改logitech_teleop.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" />中的 default值即可)
+
+注意:键盘和罗技手柄二者选其一即可
+
+通过键盘或者罗技手柄控制底盘开始建图,控制机器人在区域中运行,并在 rviz 的界面中实时显示,获得该区域的完整地图后如图所示:
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img40.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img41.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img42.png)![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img43.png)
 
@@ -552,7 +576,110 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 
 ## 7.3 视觉建图
 
-正在开发。。。
+### 7.3.1 安装驱动与依赖
+
+安装 realsensor 驱动: 注意先不要插上 realsensor 设备!!!安装方式可参考官方。
+
+1.注册服务器的公钥:
+
+`sudo apt-key adv --keyserver keys.gnupg.net --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE`
+
+如果仍然无法检索公钥,请检查并指定代理设置: export http_proxy="http://<proxy>:<port>" , 并重新运行该命令。 请参阅以下其他方法。
+
+2.将服务器添加到存储库列表中:
+
+`Ubuntu 16 LTS:
+sudo add-apt-repository "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo xenial main" -u`
+
+`Ubuntu 18 LTS:
+sudo add-apt-repository "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo bionic main" -u`
+
+3.安装库(如果升级软件包,请参阅下面的部分):
+
+`sudo apt-get install librealsense2-dkms`
+
+`sudo apt-get install librealsense2-utils`
+
+以上两行将部署 librealsense2 udev 规则,构建并激活内核模块,运行时库以及可执行的演示和工具。
+
+4.(可选)安装开发人员和调试软件包:
+
+`sudo apt-get install librealsense2-dev`
+
+`sudo apt-get install librealsense2-dbg`
+
+安装了 dev 软件包后,您可以使用 g ++ -std = c ++ 11 filename.cpp -lrealsense2 或您选择的 IDE 编译具有 librealsense 的应用程序。
+
+重新连接英特尔实感深度摄像头并运行:
+
+打开一新的终端,运行图下指令:
+
+`realsense-viewer`
+
+验证内核是否已更新:
+
+`modinfo uvcvideo | grep "version:"`
+
+会出现 realsense 字符串,如下图所示
+
+安装 realsensor ros 功能包
+
+`sudo apt-get install ros-kinetic-realsense2-camera`
+
+安装 rtabmap ros 功能包
+
+`sudo apt-get install ros-kinetic-rtabmap-ros`
+
+### 7.3.2 确定 realsensor 的位置
+
+默认是安装了支架的,位置与 aimibotV2_description 的 urdf 文件中描述的一致,可以通过 roslaunch aimibot2_description display.launch 来查看 realsensor 安装位置是否与实际安装位置一致。且坐标系应如图所示
+
+相机坐标系 x 轴与相机方向一致。若需要人为更改相机姿态,则需要自己设置aimibotV2_description 的 urdf 描述文件。在 aimibotV2_description/urdf/aimibot.urdf 文件中找到如下设置:
+
+`<joint
+name="realsense_joint"
+type="fixed">
+<origin
+xyz="0.22476 4.8928E-05 0.5145 "
+rpy="0 0 0" />
+<!--这里设置相机姿态
+-->
+<parent
+link="base_footprint" />
+<child
+link="realsense_link" />
+<axis
+xyz="0 0 0" />
+</joint>`
+
+rpy="0 0 0"处可以设置姿态,如果位置有变动,则需要以 base_footprint 底盘坐标系作为参考,来变化
+
+###7.3.3 建图
+
+1.建图原理简介
+ 
+建图会同时通过视觉 slam 建立点云地图,以及激光 slam 建立栅格地图,导航最后通过视觉点云地图来定位,通过激光的栅格地图来导航,通过激光来避障。首先进行建图,建图的期间尽量保持环境是静态的,目前的 rtabmap 无法剔除动态点云。建图之后保存地图文件,然后依赖地图文件进行定位与导航。
+
+2.建图
+
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
+
+`roslaunch aimibot rtabmap_local.launch rviz:=true`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改rtabmap_local.launch 文件中的<arg name="serialport"
+default="/dev/ttyUSB0" />中的 default 值即可)
+
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,通过键盘控制机器人建图:
+
+`roslaunch aimibot keyboard_teleop.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改keyboard_teleop.launch 文件中的<arg name="serialport" default="/dev/ttyUSB0" /> 中的default 值即可)
+
+或者使用手柄控制机器人建图,建好的地图关闭软件,地图保存在~/.ros 中rtabmap.db。
+
+在 Home 文件下按 ctrl+h 显示隐藏文件
+
+进入.ros 文件夹即可看到保存的地图,如下图所示的 rtabmap.db
 
 # 第8 章导航 （Navigation）
 
@@ -566,15 +693,20 @@ SLAM（同时定位和地图绘制）是一种通过估计地图在任意空间�
 
 1. 启动底盘：
 
-打开终端，执行：
+打开一终端执行 sudo chmod 777 /dev/ttyUSB*获得串口权限,执行:
 
 `roslaunch aimibot minimal.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改minimal.launch 文件中的<arg name="serialport"
+default="/dev/ttyUSB0" />中的default 值即可)
 
 2. 启动激光雷达：
 
 另开一终端，执行：
 
 `roslaunch aimibot ls01B_laser.launch`
+
+(由于串口号为随机分配,所以也可能是”/dev/ttyUSB1”,只需修改ls01B_laser.launch 文件中的<param name="serial_port" value="/dev/ttyUSB1"/> 中的value 值即可)
 
 ![](https://github.com/AimiplusTech/aimibotV2/blob/master/images/img46.png)
 
