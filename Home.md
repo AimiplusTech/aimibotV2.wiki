@@ -664,7 +664,7 @@ sudo add-apt-repository "deb http://realsense-hw-public.s3.amazonaws.com/Debian/
 
 rpy="0 0 0"处可以设置姿态,如果位置有变动,则需要以 base_footprint 底盘坐标系作为参考,来变化
 
-###7.3.3 建图
+### 7.3.3 建图
 
 1.建图原理简介
  
